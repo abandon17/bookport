@@ -4,6 +4,8 @@ Newest first. Work in progress collects under Unreleased until the next release.
 
 ## Unreleased
 
+- **PDF** keeps one-dimensional and mixed CCITT Group 3 page scans that were previously skipped in faxed and archived documents.
+
 - The command line now warns on stderr about content the reader left out. `--info` lists the same messages in `lost`. Contributed by [@Shichen-Ding](https://github.com/Shichen-Ding) in [#38](https://github.com/crisptech/bookport/pull/38).
 - **Fixed: ODT paragraph direction.** Right-to-left source paragraphs keep their writing direction in ODT, and ODT paragraphs with that writing mode are read back with `dir="rtl"`. Contributed by [@Alind1007](https://github.com/Alind1007) in [#32](https://github.com/crisptech/bookport/pull/32).
 - **Fixed: scene breaks (`<hr>`) survive DOCX, ODT and RTF round trips.** Empty paragraphs with a bottom border (`w:pBdr/w:bottom` in DOCX, `\brdrb` in RTF) and ODT's `Horizontal_20_Line` style (or a paragraph bottom border) are now read back as `<hr/>` instead of empty paragraphs; plain empty paragraphs and paragraphs with text stay paragraphs. Contributed by [@loaff123](https://github.com/loaff123) in [#37](https://github.com/crisptech/bookport/pull/37).
