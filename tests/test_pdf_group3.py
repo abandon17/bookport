@@ -141,6 +141,8 @@ def assert_scan_pixels(path, row, width=13, height=8):
 @pytest.mark.parametrize("end_of_line", [False, True])
 @pytest.mark.parametrize("code,row", [("1011111000110111", 1584), ("100011110011000111", 3096),
                                      ("101111100010000111", 3632)])
+
+
 def test_aligned_eol_keeps_immediately_following_one_dimensional_codes(tmp_path, code, row, end_of_line):
     # Rounding the position after EOL skips four genuine code bits here. Each
     # wrong row still decodes to 13 pels and ends at exactly the correct bit,

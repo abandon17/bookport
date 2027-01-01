@@ -4,6 +4,10 @@ Newest first. Work in progress collects under Unreleased until the next release.
 
 ## Unreleased
 
+### Changed
+
+- The contributor guide has the setup for Linux and macOS. Contributed by [@Shichen-Ding](https://github.com/Shichen-Ding) in [#39](https://github.com/crisptech/bookport/pull/39).
+
 ### Fixed
 
 - PDF pages scanned as one-dimensional or mixed CCITT Group 3 fax are kept; they were skipped. Contributed by [@abandon17](https://github.com/abandon17) in [#40](https://github.com/crisptech/bookport/pull/40).
