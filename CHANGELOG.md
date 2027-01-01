@@ -2,6 +2,12 @@
 
 Newest first. Work in progress collects under Unreleased until the next release.
 
+## Unreleased
+
+### Changed
+
+- The contributor guide has the setup for Linux and macOS. Contributed by [@Shichen-Ding](https://github.com/Shichen-Ding) in [#39](https://github.com/crisptech/bookport/pull/39).
+
 ## 2026-12-26: bookport 0.5.0, every script in PDFs, metafiles, and Markdown as GitHub shows it
 
 ### Added
